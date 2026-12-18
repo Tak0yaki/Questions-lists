@@ -1,0 +1,3 @@
+<player>, sit on <rem_player>'s lap until your next turn.
+<player>, take a drink if you've ever had feelings for <rem_player>
+<player>, tell <random> an explicit joke.
