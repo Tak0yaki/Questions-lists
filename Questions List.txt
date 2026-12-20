@@ -3,15 +3,15 @@ marry, fuck, kill
 <player>, What is your most taboo fetish?
 <player>, Have you ever cheated on a partner?
 <player>, Are you still a virgin?
-<player>, Have you ever stolen monney from your family?
+<player>, Have you ever stolen money from your family?
 <player>, Have you ever fucked in public?
 <player>, Have you ever erp'd in a public lobby?
 <player>, Have you ever cheated in an online game?
-<player>, What is your most embarasing game you played on steam?
+<player>, What is your most embarrassing game you played on steam?
 <player>, What is your most favorite bodily fluid?
-<player>, What bodypart do you find most atractive?
+<player>, What bodypart do you find most attractive?
 <player>, Ever had a crush on a teacher?
-<player>, The penis goes in the square hole! Name the strangest ESP/DPS hole you have ever interacted with in a sexual manner.
+<player>, The penis goes in the square hole! Name the strangest SPS/DPS hole you have ever interacted with in a sexual manner.
 <player>, Have you ever fucked inside of a moving vehicle?
 <player>, What animated character would you smash?
 <player>, Ever had sex/erp with more then two people at once?
