@@ -1,3 +1,23 @@
-<player>, sit on <rem_player>'s lap until your next turn.
-<player>, take a drink if you've ever had feelings for <rem_player>
-<player>, tell <random> an explicit joke.
+<player>, ever had a dream about an ex?
+marry, fuck, kill
+<player>, What is your most taboo fetish?
+<player>, Have you ever cheated on a partner?
+<player>, Are you still a virgin?
+<player>, Have you ever stolen monney from your family?
+<player>, Have you ever fucked in public?
+<player>, Have you ever erp'd in a public lobby?
+<player>, Have you ever cheated in an online game?
+<player>, What is your most embarasing game you played on steam?
+<player>, What is your most favorite bodily fluid?
+<player>, What bodypart do you find most atractive?
+<player>, Ever had a crush on a teacher?
+<player>, The penis goes in the square hole! Name the strangest ESP/DPS hole you have ever interacted with in a sexual manner.
+<player>, Have you ever fucked inside of a moving vehicle?
+<player>, What animated character would you smash?
+<player>, Ever had sex/erp with more then two people at once?
+<player>, Would you smash <rem_player>?
+<player>, If <rem_player> was the last person on earth, would you fuck them? 
+<player>, Ever had sex/erp with pets in the room?
+<player>, Would you erp with a furry? 
+<player>, Would you erp with an eboy/egirl?
+<player>, If you had to choose, would you rather have erp with a FNAF, MLP or Sonic avatar?
